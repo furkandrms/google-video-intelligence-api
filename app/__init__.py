@@ -1,0 +1,1 @@
+# FastAPI Video Intelligence API Visualizer package

@@ -1,0 +1,117 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs
+*.log
+logs/
+app.log
+
+# Uploads and temporary files
+temp/
+tmp/
+*.tmp
+
+# Google Cloud Credentials (CRITICAL SECURITY)
+*.json
+!.env.example
+eastern-robot-*.json
+service-account-*.json
+google-credentials-*.json
+
+# Analysis Results (can be large)
+analysis_result_*.json
+analysis_error_*.json
+
+# Cache and Session
+.cache/
+.pytest_cache/
+.coverage
+htmlcov/
+.session/
+
+# Jupyter
+.ipynb_checkpoints
+
+# Package managers
+.pip
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Testing
+.tox/
+.nox/
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+
+# Documentation
+docs/_build/
+
+# Streamlit
+.streamlit/
+
+# FastAPI
+.fastapi/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Redis
+dump.rdb
+
+# Environment specific
+local_settings.py
+config_local.py
+settings_local.py
+
+# Video files
+eastern-robot-472517-m1-feb480d65b72.json
